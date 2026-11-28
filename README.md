@@ -3,6 +3,7 @@
 ```
 https://cdn.jsdelivr.net/gh/xiaoliduck/clash-rules@main/rule/Surge/Ads/Ads.list
 https://cdn.jsdelivr.net/gh/xiaoliduck/clash-rules@main/rule/Surge/CN/CN.list
+https://cdn.jsdelivr.net/gh/xiaoliduck/clash-rules@main/rule/Surge/ProxyRules/ProxyRules.list
 https://cdn.jsdelivr.net/gh/xiaoliduck/clash-rules@main/rule/Surge/Lan/Lan.list
 https://cdn.jsdelivr.net/gh/xiaoliduck/clash-rules@main/rule/Surge/Telegram/Telegram.list
 https://cdn.jsdelivr.net/gh/xiaoliduck/clash-rules@main/rule/Surge/YouTube/YouTube.list
